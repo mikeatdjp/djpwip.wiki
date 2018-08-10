@@ -1,4 +1,14 @@
 Welcome to the djpwip wiki!
 
 
-RestoringBacPacs
+
+
+[[Link for Onboarding stuff]]
+
+[[Restoring BacPacs]]
+
+[[Dealing with Azure Support]]
+
+[[troubleshooting image manager]]
+
+[[Other non readme topical team stuff]]
